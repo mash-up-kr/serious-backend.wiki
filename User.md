@@ -14,14 +14,20 @@ public class UserJoinCommand {
 }
 ```
 - response
-```java
-
-    private int id;
-    private String uuid;
-    private String nickname;
-    private LocalDateTime createAt;
-    private UserColorModel color;
-    private String introduce;
-    private int age;
-    private Gender gender;
+```json
+{
+    "id" : 100,
+    "uuid" : "sdfsdf-sdfsdf-sdfsdf",
+    "nickname" : "sdfsdf",
+    "createAt" : "2017-11-04T18:32:22",
+    "color" : {
+        "id" : 23,
+        "type" : "EXTREME_LEFT",
+        "code" : "#232323"
+    },
+    "introduce" : "sdfsdsdf",
+    "age" : 30,
+    "gender" : "MALE"
+}
+    
 ```

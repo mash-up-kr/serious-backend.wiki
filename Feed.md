@@ -1,6 +1,6 @@
 # Join
 
-- endpoint : /feed/{subjectId}?cursor=330
+- GET /feed/{subjectId}?cursor=330
 - Response
 ```json
 {

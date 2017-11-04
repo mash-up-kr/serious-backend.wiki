@@ -12,7 +12,7 @@
 
 # Subjects
 
-- GET /subject
+- GET /subject?cursor=10
 - Response
 ```json
 {

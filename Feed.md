@@ -1,4 +1,4 @@
-# Join
+# get feed
 
 - GET /feed/{subjectId}?cursor=330
 - Response

@@ -2,15 +2,14 @@
 
 - endpoint : /user/register
 - body
-```java
-public class UserJoinCommand {
-    
-    private String uuid;
-    private String nickname;
-    private UserColor color;
-    private String introduce;
-    private int age;
-    private Gender gender;
+```json
+{
+    "uuid" : "sdfsdf-sdfsdfsd-sdfsdf",
+    "nickname" : "sdfsdf",
+    "color" : "EXTREME_RIGHT",
+    "introduce" : "sdfsdfsdf",
+    "age" : 30,
+    "gender" : "MALE"
 }
 ```
 - response

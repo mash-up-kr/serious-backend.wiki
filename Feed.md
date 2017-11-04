@@ -102,6 +102,7 @@
 # get feed mine
 
 - GET /feed/mine?cursor=330
+- Header (userId, 12123)
 - Response
 ```json
 {

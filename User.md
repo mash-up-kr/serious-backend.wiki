@@ -6,7 +6,7 @@
 {
     "uuid" : "sdfsdf-sdfsdfsd-sdfsdf",
     "nickname" : "sdfsdf",
-    "color" : "EXTREME_RIGHT",
+    "biasType" : "EXTREME_RIGHT",
     "introduce" : "sdfsdfsdf",
     "age" : 30,
     "gender" : "MALE"
@@ -19,10 +19,9 @@
     "uuid" : "sdfsdf-sdfsdf-sdfsdf",
     "nickname" : "sdfsdf",
     "createAt" : "2017-11-04T18:32:22",
-    "color" : {
-        "id" : 23,
-        "type" : "EXTREME_LEFT",
-        "code" : "#232323"
+    "bias": {
+        "id": 5,
+        "type": "EXTREME_RIGHT"
     },
     "introduce" : "sdfsdsdf",
     "age" : 30,

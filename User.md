@@ -8,7 +8,7 @@
     "nickname" : "sdfsdf",
     "biasType" : "EXTREME_RIGHT",
     "introduce" : "sdfsdfsdf",
-    "age" : 30,
+    "ageRange" : 3,
     "gender" : "MALE"
 }
 ```
@@ -24,7 +24,7 @@
         "type": "EXTREME_RIGHT"
     },
     "introduce" : "sdfsdsdf",
-    "age" : 30,
+    "ageRange" : 3,
     "gender" : "MALE"
 }
     

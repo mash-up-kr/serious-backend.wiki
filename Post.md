@@ -7,8 +7,7 @@
 {
     "title" : "sdfsdf",
     "contents" : "sdfsdfsdfsdf",
-    "reaction" : "AGREE",
-    "enbaleChat" : false
+    "reaction" : "AGREE"
 }
 ```
 - Response

@@ -12,6 +12,6 @@ public enum Gender {
 ```
 
 ```java
-public enum PostVote {
+public enum ReactionType {
     AGREE, DISAGREE, NEUTRAL;
 }

@@ -7,7 +7,7 @@
 {
     "title" : "sdfsdf",
     "contents" : "sdfsdfsdfsdf",
-    "vote" : "AGREE",
+    "reaction" : "AGREE",
     "enbaleChat" : false
 }
 ```
@@ -27,19 +27,17 @@
         "uuid" : "sdfsdf-sdfsdf-sdfsdf",
         "nickname" : "sdfsdf",
         "createAt" : "2017-11-04T18:32:22",
-        "color" : {
+        "bias" : {
             "id" : 23,
-            "type" : "EXTREME_LEFT",
-            "code" : "#232323"
+            "type" : "EXTREME_LEFT"
         },
         "introduce" : "sdfsdsdf",
         "age" : 30,
         "gender" : "MALE"  
     },
-    "vote" : {
-        "id" : 23,
+    "reaction" : {
+        "id" : 1,
         "type" : "AGREE"
-    },
-    "enableChat" : true
+    }
 }
 ```

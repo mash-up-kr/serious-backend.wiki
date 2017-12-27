@@ -1,6 +1,6 @@
 ## Enum datas
 ```java
-public enum BiasType {
+public enum UserBias {
     EXTREME_LEFT, LEFT, MID, RIGHT, EXTREME_RIGHT
 }
 ```
